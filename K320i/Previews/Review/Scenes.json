@@ -1,0 +1,243 @@
+[
+  {
+    "file": "01 Digital Life.blend",
+    "scenes": [
+      {
+        "name": "01   Portrait",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 17
+      },
+      {
+        "name": "02   iPhone",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 17
+      },
+      {
+        "name": "03   macOS",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 17
+      }
+    ],
+    "objects": 115,
+    "polygons": 183083,
+    "materials": 26,
+    "packed": [],
+    "lifeCheck": {
+      "traces": 42,
+      "contacts": 42,
+      "angleDegrees": 45,
+      "widthPx": 0.707,
+      "padRadiusPx": 0.682,
+      "stemDeviationPx": 1e-05,
+      "rearFilaments": 9,
+      "rearClearance": 0.23153
+    }
+  },
+  {
+    "file": "02 Pink Plastic.blend",
+    "scenes": [
+      {
+        "name": "01   Portrait",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 17
+      },
+      {
+        "name": "02   iPhone",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 17
+      },
+      {
+        "name": "03   macOS",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 17
+      }
+    ],
+    "objects": 12,
+    "polygons": 245249,
+    "materials": 12,
+    "packed": []
+  },
+  {
+    "file": "03 Ribbon Threads.blend",
+    "scenes": [
+      {
+        "name": "01   Portrait",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 6
+      },
+      {
+        "name": "02   iPhone",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 6
+      },
+      {
+        "name": "03   macOS",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 6
+      }
+    ],
+    "objects": 14,
+    "polygons": 140449,
+    "materials": 14,
+    "packed": [],
+    "ribbonCheck": {
+      "parts": 13,
+      "pairs": 78,
+      "intersections": []
+    }
+  },
+  {
+    "file": "04 Blue Pattern.blend",
+    "scenes": [
+      {
+        "name": "01   Portrait",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 10
+      },
+      {
+        "name": "02   iPhone",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 10
+      },
+      {
+        "name": "03   macOS",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 10
+      }
+    ],
+    "objects": 238,
+    "polygons": 1497020,
+    "materials": 2,
+    "packed": [],
+    "blueCheck": {
+      "lenses": 119,
+      "tiles": 119,
+      "matchedBorders": 207
+    }
+  },
+  {
+    "file": "05 Light Beam.blend",
+    "scenes": [
+      {
+        "name": "01   Portrait",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 16
+      },
+      {
+        "name": "02   iPhone",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 16
+      },
+      {
+        "name": "03   macOS",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 16
+      }
+    ],
+    "objects": 964,
+    "polygons": 850292,
+    "materials": 23,
+    "packed": []
+  },
+  {
+    "file": "09 Heart of Glass.blend",
+    "scenes": [
+      {
+        "name": "01   Portrait",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 24
+      },
+      {
+        "name": "02   iPhone",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 24
+      },
+      {
+        "name": "03   macOS",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 24
+      }
+    ],
+    "objects": 3,
+    "polygons": 90113,
+    "materials": 3,
+    "packed": [],
+    "heartCheck": {
+      "centreX": 0.013,
+      "sphereCentreX": 0.013,
+      "width": 0.716
+    }
+  },
+  {
+    "file": "15 Glass.blend",
+    "scenes": [
+      {
+        "name": "01   iPhone 2x",
+        "device": "CPU",
+        "width": 2640,
+        "height": 5736,
+        "samples": 36
+      },
+      {
+        "name": "02   macOS 5K",
+        "device": "CPU",
+        "width": 5120,
+        "height": 2880,
+        "samples": 36
+      },
+      {
+        "name": "03   Portrait 3×4",
+        "device": "CPU",
+        "width": 3600,
+        "height": 4800,
+        "samples": 36
+      }
+    ],
+    "objects": 2,
+    "polygons": 122881,
+    "materials": 3,
+    "packed": [
+      "Ice   /   16×9",
+      "Ice   /   Ribbons",
+      "Studio   /   Softboxes",
+      "Маски стекла",
+      "Оптическая плотность"
+    ]
+  }
+]

@@ -1,0 +1,202 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 Blue Pattern · Sony Ericsson K320i</title>
+<style>
+:root{color-scheme:dark;--bg:#101113;--card:#1c1e21;--fg:#f1f4f6;--muted:#a9afb7;--green:#c4f77b;--border:#33363b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}button,a,input{color:inherit;font:inherit}
+button,a{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;text-decoration:none;border:none;padding:0;background:none;border-radius:8px;gap:8px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}button:disabled{opacity:.56;cursor:default}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+header{background:#16171aeb;backdrop-filter:blur(18px);position:sticky;top:0;border-bottom:1px solid #2e3035;z-index:2}
+.bar,main{margin:0 auto;width:min(1720px,94vw)}.bar,.brand,.title,.opts,.row,.actions,.tools,.pair,.cap,.sel,.tab,footer,.info{display:flex;align-items:center}
+.bar{gap:18px;min-height:65px}.brand{gap:10px;letter-spacing:-.42px;font-size:17px;font-weight:600;margin-right:auto}.brand svg{width:32px;height:32px;stroke:none}.brand span{border-left:1px solid #4b4e51;padding-left:13px;margin-left:4px;letter-spacing:0;font-size:14px;color:var(--muted);font-weight:430}
+#choice{font-variant-numeric:tabular-nums;color:var(--green);font-weight:540;white-space:nowrap}
+.action{background:var(--green);color:#203307;min-height:35px;padding:0 14px;font-weight:590;font-size:13px}.action:enabled:hover{background:#d5ffa0}.action svg{width:16px;height:16px}
+.opts{gap:3px;padding:3px;background:#202225;border:1px solid var(--border);border-radius:10px}.opts button{height:27px;color:#b7bcc3;padding:0 12px;font-size:13px;letter-spacing:-.1px;font-weight:510;border-radius:6px}.opts button:hover{color:white}.opts button[aria-pressed=true]{background:#404349;color:white;box-shadow:0 1px 3px #0002}
+section{padding:19px 0 22px}section+section{border-top:1px solid var(--border)}.title{gap:13px;margin:0 0 14px}.title h2{font-size:22px;letter-spacing:-.55px;margin:0;font-weight:590}.num{font-size:16px;font-weight:470;color:var(--muted);font-variant-numeric:tabular-nums}
+.sub{color:var(--muted);font-size:14px}.title .opts{margin-left:auto}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(9px,1.23vw,22px)}
+.card{min-width:0;position:relative;border-radius:11px;background:var(--card);box-shadow:0 0 0 1px var(--border);transition:box-shadow .13s}.card.active{box-shadow:0 0 0 2px var(--green);background:#27321f}
+.card.ref{background:none;box-shadow:0 0 0 1px #3e4247}
+.shot{width:100%;display:block;position:relative;border-radius:11px 11px 0 0;overflow:hidden;aspect-ratio:1.13;background:#18191b;cursor:zoom-in}
+.shot img,.frame img{position:absolute;top:50%;left:50%;display:block;width:100%;transform:translate(-50%,-50%) scale(var(--crop));user-select:none;pointer-events:none}
+.shot:hover .mag,.shot:focus-visible .mag{opacity:1}.mag{position:absolute;right:9px;top:9px;width:30px;height:30px;display:grid;place-items:center;border-radius:8px;background:#101216b8;color:white;opacity:0;transition:opacity .12s}
+[data-id="04"]{--crop:1.23}[data-id="09"]{--crop:1.61}
+section.whole .shot{aspect-ratio:3/4}section.whole .shot img{--crop:1}
+.cap,.sel{height:45px;width:100%;gap:9px;padding:0 13px;justify-content:flex-start;font-weight:520;font-size:14px;letter-spacing:-.1px}
+.sel{border-radius:0 0 11px 11px}.sel:hover{background:#ffffff0b}.ref .cap{color:#dbdfe5}.cap small{font-size:12px;color:var(--muted);margin-left:auto}
+.letter{color:var(--green);font-weight:620;font-size:14px}.tick{width:17px;height:17px;margin-left:auto;border:1px solid #626569;border-radius:50%;display:grid;place-items:center}
+.tick svg{width:13px;height:13px;opacity:0;stroke-width:2.65}.sel:hover .tick{border-color:var(--green)}.active .tick{color:#1c2810;background:var(--green);border-color:var(--green)}.active .tick svg{opacity:1}
+footer{border-top:1px solid var(--border);padding:18px 0 26px;color:var(--muted);font-size:13px;gap:15px;justify-content:space-between}footer a:hover{color:var(--green)}
+dialog{border:none;padding:0;margin:auto;color:var(--fg);border-radius:16px;background:#181a1d;box-shadow:0 0 0 1px #404247;max-height:97dvh;max-width:96vw}
+dialog::backdrop{background:#050708e6;backdrop-filter:blur(10px)}
+#viewer{padding:18px 22px}body:has(dialog[open]){overflow:hidden}.row{justify-content:space-between;gap:10px}.row strong{font-size:18px;font-weight:570}.x{width:32px;height:32px;border:1px solid #484c52}
+.pair{gap:16px;margin:16px 0 18px;align-items:flex-start}.pane{min-width:0;flex:1}.info{gap:9px;min-height:28px;margin-bottom:8px}.info span{color:var(--muted);font-size:12px;margin-left:auto}
+.frame{width:min(43vw,calc((100dvh - 212px)*.8),940px);aspect-ratio:4/5;overflow:hidden;position:relative;border-radius:7px;touch-action:none;cursor:zoom-in;background:#111}
+.frame img{--crop:1}.frame.zoom{cursor:grab}.frame.zoom:active{cursor:grabbing}.tools{justify-content:space-between;gap:14px}.tools .opts button{padding:0 10px}.tools a{color:#c9ced5;margin-left:auto}
+#notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:12px 20px;color:#111c03;background:var(--green);border-radius:10px;z-index:9;box-shadow:0 8px 30px #0006}
+#manual{padding:20px;width:420px}#manual input{margin-top:16px;width:100%;padding:12px;border:1px solid #686b71;background:#0d1012;border-radius:6px}
+@media(max-width:1120px){.brand span,.cap small{display:none}.cap,.sel{height:40px;padding:0 9px;font-size:13px;gap:6px}.tick{height:15px;width:15px}.grid{gap:10px}}
+@media(max-width:930px){.brand b,.sub{display:none}.bar{gap:10px}.sel{font-size:12px}.tick{display:none}.card.active .letter{color:#1e3113;background:var(--green);padding:1px 4px;border-radius:4px}.tools{flex-wrap:wrap}}
+@media(max-width:770px){.bar{min-height:56px;gap:9px;flex-wrap:wrap;padding:8px 0}.bar .opts{order:4;width:100%}.bar .opts button{flex:1}.bar .brand{font-size:16px;gap:6px}.bar svg{width:26px;height:26px}.bar .action{font-size:12px;padding:0 9px;min-height:32px}.action svg{display:none}.grid{grid-template-columns:1fr 1fr;gap:12px}.ref{grid-column:1/-1;width:calc(50% - 6px);margin:auto}.title h2{font-size:18px}.title{gap:7px}.num{font-size:13px}.title .opts button{font-size:12px;padding:0 7px}.sel{font-size:13px}.tick{display:grid}.mag{opacity:1;width:23px;height:23px}.mag svg{width:15px;height:15px}.pair{gap:7px}#viewer{padding:13px}.frame{width:calc((min(94vw,770px) - 34px)/2)}.tools{gap:9px}.info{font-size:12px}.info span{display:none}.tools .opts button{padding:0 8px}.tools a{font-size:12px}.row strong{font-size:16px}footer{font-size:12px;align-items:flex-start;flex-direction:column}.brand span{display:none}#choice{font-size:12px}.opts button{height:25px}}
+@media(max-width:380px){.tick{display:none}.bar .action span{display:none}.title h2{font-size:16px}.title .opts button{padding:0 5px}}
+
+.heart{color:#c4f77b;gap:4px;font-size:13px}.heart:hover,footer a:hover{text-decoration:underline}
+section{padding:15px 0 18px}.title h2{font-size:21px}.lower h2{font-size:18px;font-weight:540}
+.upper .shot{aspect-ratio:4/5;--crop:1}.upper.whole .shot{aspect-ratio:3/4}
+.lower .shot{aspect-ratio:1.58;border-radius:9px}
+.lower .shot img{max-width:none;transform:translate(-50%,-50%)}
+.lower .cap{height:30px;padding-left:4px;font-size:13px;color:var(--muted)}
+.lower .area{min-width:0}.ref .cap{font-weight:500}
+#choice:empty{display:none}.lower .area.active .cap{color:var(--green)}
+#baseType{border-radius:6px;background:#303338;padding:6px 12px}#baseType:hover{background:#424549}
+#viewTabs button{min-width:30px}footer{padding:14px 0}
+@media(max-width:970px){.upper .cap,.upper .sel{gap:5px;padding:0 8px;font-size:12px}.lower .cap{font-size:12px;gap:5px}.brand span{display:none}}
+@media(max-width:770px){
+ .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:11px 8px}
+ .ref,.lower .area:nth-child(-n+2){grid-column:span 3;width:100%;margin:0}
+ .card:not(.ref),.lower .area:nth-child(n+3){grid-column:span 2}
+ .upper .sel,.lower .cap{font-size:12px;letter-spacing:-.28px;gap:4px;padding:0 5px}.tick{display:none}
+ .bar .heart span,.bar .action span{display:none}.bar .action{padding:0 7px}
+ .title h2{font-size:17px}.lower .shot{aspect-ratio:1.05}.lower h2{font-size:15px}
+ .lower .cap{height:32px}.letter{font-size:13px}.lower .opts button{padding:0 6px}
+ #baseType{font-size:12px;padding:5px 7px}.title{margin-bottom:10px}section{padding:14px 0}
+}
+@media(max-width:485px){.lower h2{font-size:0}.lower h2:after{content:"Блики";font-size:16px}.sel .long,.cap .long{display:none}.bar .brand{font-size:14px}.bar{gap:6px}}
+@media(min-width:1100px) and (max-height:850px){.bar,main{width:min(94vw,157dvh)}section{padding:11px 0 13px}.title{margin-bottom:10px}.bar{min-height:56px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg viewBox="0 0 34 34" class="logo" aria-hidden="true"><defs><linearGradient id="g" x2=".35" y2="1"><stop stop-color="#e6ff86"/><stop offset=".55" stop-color="#b0f763"/><stop offset="1" stop-color="#44c988"/></linearGradient></defs><path fill="url(#g)" fill-rule="evenodd" d="M2 19a15 11 -32 1 0 30 -4a15 11 -32 1 0 -30 4M9 20a9 5 -31 1 1 17 -7a9 5 -31 1 1 -17 7"/></svg><div><b>Sony Ericsson </b>K320i</div><span>Blue Pattern</span></div>
+<a href="Сравнение.html#09" class="heart">09 B <span>· Сердце</span> ↗</a><div id="choice" aria-live="polite"></div><button class="action" id="copy" disabled><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></svg>Скопировать<span>выбор</span></button>
+</div></header>
+<main><section class="upper"><div class="title"><span class="num">04</span><h2>Blue Pattern</h2><span class="sub">Лёгкий глянец</span>
+<div class="opts" id="format"><button aria-pressed="true">Кадр K320i</button><button aria-pressed="false">3∶4</button></div></div>
+<div class="grid" id="gallery"></div></section>
+<section class="lower"><div class="title"><h2>Блики крупно</h2>
+<div class="opts" id="part"><button aria-pressed="true">Слева</button><button aria-pressed="false">По центру</button><button aria-pressed="false">Справа</button></div></div>
+<div class="grid" id="details"></div></section>
+<footer><div>Нажми на картинку для сравнения. Переключай варианты стрелками ← →.</div><a href="Сравнение.html">Все 15 обоев ↗</a></footer></main>
+<dialog id="viewer" aria-label="Сравнение с увеличением">
+<div class="row"><strong id="viewTitle"></strong><button id="close" class="x" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+<div class="pair">
+<div class="pane"><div class="info"><button id="baseType"></button><span id="res"></span></div><div class="frame"><img id="left" draggable="false" alt="Для сравнения"></div></div>
+<div class="pane"><div class="info"><b class="letter" id="letter"></b><div id="name"></div><span>1440 × 1920</span></div><div class="frame"><img id="right" draggable="false" alt="Вариант"></div></div>
+</div>
+<div class="tools"><div class="opts" id="viewTabs" aria-label="Вариант"></div><div class="opts" id="zoom" aria-label="Масштаб"><button>1×</button><button>2×</button><button>4×</button></div><a id="raw" target="_blank" rel="noopener">PNG ↗</a><button class="action" id="accept">Выбрать</button></div>
+</dialog>
+<dialog id="manual"><div class="row"><strong>Скопируй выбор в чат</strong><button id="finished" class="x" aria-label="Закрыть">×</button></div><input readonly id="selection"></dialog><div id="notice" hidden role="status"></div>
+<script>
+const $=id=>document.getElementById(id),all=s=>Array.from(document.querySelectorAll(s))
+const codes=['E','F','G'],key='k320i.gloss.1',chosen={}
+const labels={ref:'Оригинал',old:'До глянца',E:'Мягкий',F:'По краю',G:'Широкий'}
+const file=c=>c==='ref'?'Reference/Frames/04.png':c==='old'?'Previews/Variants/04-previous.png':'Previews/Gloss/04-'+c+'.png'
+const areas=[[28,45],[72,37],[104,57]]
+let source='ref',letter='E',zoom=1,offset=[0,0],drag,timeout,area=0
+try{const saved=localStorage.getItem(key);if(codes.includes(saved))chosen.code=saved}catch{}
+const mag='<span class="mag"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5M7 10.5h7m-3.5-3.5v7"/></svg></span>'
+const tick='<span class="tick"><svg viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg></span>'
+
+const summary=()=>chosen.code?'04 '+chosen.code:''
+function refresh(){
+ all('[data-code]').forEach(e=>{
+   let active=e.dataset.code===chosen.code
+   e.classList.toggle('active',active)
+   e.querySelector('.sel')?.setAttribute('aria-pressed',active)
+ })
+ $('choice').textContent=summary()
+ $('copy').disabled=!summary()
+ $('accept').textContent=chosen.code===letter?'Выбрано '+letter+' ✓':'Выбрать '+letter
+}
+function choose(code){
+ chosen.code=chosen.code===code?'':code
+ try{localStorage.setItem(key,chosen.code)}catch{}
+ refresh()
+}
+function detail(i){
+ area=i
+ const [x,y]=areas[i],f=128/47
+ all('#part button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ for(const im of all('#details img')){
+  im.style.width=(100*f)+'%'
+  im.style.left=(50-(x-64)*f*100/128)+'%'
+  im.style.top='calc(50% - '+((y-80)*f*100/128)+'cqw)'
+ }
+}
+for(const c of ['ref','old',...codes]){
+ const alt=codes.includes(c),name=alt?c+' · '+labels[c]:labels[c]
+ const caption=alt?'<span class="letter">'+c+'</span>'+labels[c]:labels[c]
+ const shot='<button class="shot" aria-label="Увеличить · '+name+'"><img draggable="false" src="'+file(c)+'" alt="'+name+'">'+mag+'</button>'
+ const box=document.createElement('div')
+ box.className='card'+(alt?'':' ref');box.dataset.code=c
+ box.innerHTML=shot+(alt?'<button class="sel">'+caption+tick+'</button>':'<div class="cap">'+caption+'<small>'+(c==='ref'?'128 × 160':'1440 × 1920')+'</small></div>')
+ if(alt)box.querySelector('.sel').onclick=()=>choose(c)
+ box.querySelector('.shot').onclick=()=>openView(c,false)
+ $('gallery').appendChild(box)
+ const d=document.createElement('div')
+ d.className='area';d.dataset.code=c
+ d.innerHTML=shot+'<div class="cap">'+caption+'</div>'
+ d.querySelector('.shot').style.containerType='inline-size'
+ d.querySelector('.shot').onclick=()=>openView(c,true)
+ $('details').appendChild(d)
+}
+all('#part button').forEach((b,i)=>b.onclick=()=>detail(i))
+all('#format button').forEach((b,i)=>b.onclick=()=>{
+ document.querySelector('.upper').classList.toggle('whole',i===1)
+ all('#format button').forEach((v,k)=>v.setAttribute('aria-pressed',i===k))
+})
+detail(0)
+$('baseType').onclick=()=>{source=source==='ref'?'old':'ref';show()}
+function show(){
+ $('viewTitle').textContent='04   Blue Pattern'
+ $('baseType').textContent=labels[source]+' ⇄'
+ $('res').textContent=source==='ref'?'128 × 160':'1440 × 1920'
+ $('left').src=file(source);$('letter').textContent=letter;$('name').textContent=labels[letter]
+ $('right').src=$('raw').href=file(letter);$('right').alt=labels[letter]
+ all('#viewTabs button').forEach(b=>b.setAttribute('aria-pressed',letter===b.textContent))
+ refresh();position()
+}
+function openView(code,tight){
+ if(!codes.includes(code))source=code
+ letter=codes.includes(code)?code:chosen.code||letter
+ zoom=tight?2:1;offset=[0,0]
+ $('viewer').showModal();show()
+ if(tight){
+   const frame=document.querySelector('.frame'),[x,y]=areas[area]
+   offset=[(64-x)*zoom*frame.clientWidth/128,(80-y)*zoom*frame.clientWidth/128];position()
+ }
+}
+function position(){
+ const frame=document.querySelector('.frame')
+ const limit=(d,v)=>Math.max(-d*(zoom-1)/2,Math.min(d*(zoom-1)/2,v))
+ offset=[limit(frame.clientWidth,offset[0]),limit(frame.clientHeight,offset[1])]
+ all('.frame').forEach(el=>{el.classList.toggle('zoom',zoom>1);el.firstElementChild.style.transform='translate(-50%,-50%) translate('+offset[0]+'px,'+offset[1]+'px) scale('+zoom+')'})
+ all('#zoom button').forEach(b=>b.setAttribute('aria-pressed',parseInt(b.textContent)===zoom))
+}
+function scale(z){offset=offset.map(v=>v*z/zoom);zoom=z;position()}
+all('#zoom button').forEach(b=>b.onclick=()=>scale(parseInt(b.textContent)))
+for(const code of codes){const b=document.createElement('button');b.textContent=code;b.onclick=()=>{letter=code;show()};$('viewTabs').appendChild(b)}
+for(const f of all('.frame')){
+ f.onpointerdown=e=>{if(e.button!==0)return;drag=[e.clientX,e.clientY,...offset,e.pointerId];f.setPointerCapture(e.pointerId)}
+ f.onpointermove=e=>{if(drag&&e.pointerId===drag[4]){offset=[drag[2]+e.clientX-drag[0],drag[3]+e.clientY-drag[1]];position()}}
+ f.onpointerup=e=>{if(drag&&zoom===1)scale(2);drag=null}
+ f.onlostpointercapture=()=>drag=null
+ f.ondblclick=()=>scale(zoom===4?1:4)
+}
+$('viewer').onkeydown=e=>{
+ const key=e.key.toUpperCase()
+ if(codes.includes(key)){letter=key;show()}
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();letter=codes[(codes.indexOf(letter)+(e.key==='ArrowRight'?1:2))%3];show()}
+}
+$('accept').onclick=()=>{if(chosen.code!==letter)choose(letter);$('viewer').close()}
+$('close').onclick=()=>$('viewer').close()
+$('viewer').onclick=e=>{if(e.target!==$('viewer'))return;const r=$('viewer').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('viewer').close()}
+window.onresize=()=>{if($('viewer').open)position()}
+$('finished').onclick=()=>$('manual').close()
+$('copy').onclick=async()=>{
+ const text=summary()
+ if(!text)return
+ try{await navigator.clipboard.writeText(text);clearTimeout(timeout);$('notice').hidden=false;$('notice').textContent='Скопировано. Вставь выбор в чат.';timeout=setTimeout(()=>$('notice').hidden=true,2500)}
+ catch{$('selection').value=text;$('manual').showModal();$('selection').select()}
+}
+refresh()
+</script></body></html>
