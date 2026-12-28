@@ -28,7 +28,7 @@ async function main() {
       if (!/^(0[1-9]|1[0-5])$/.test(key)) throw Error('Use a two-digit number from 01 to 15')
       const images = {phone:url(root, 'Reference', 'Frames', key+'.png')}
       for (const [id, dir] of [['apple','macOS'], ['pro','iPhone']]) {
-        const base = path.join(root, 'Wallpapers', dir)
+        const base = path.join(root, dir)
         const file = fs.readdirSync(base).find(x => x.startsWith(key+' ') && /[.](png|jpg)$/i.test(x))
         if (!file) throw Error('Missing wallpaper '+key+' in '+base)
         images[id] = url(base, file)

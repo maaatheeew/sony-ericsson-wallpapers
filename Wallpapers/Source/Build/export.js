@@ -7,7 +7,7 @@ async function pack(i){
 for (const [fmt,w,h] of formats){
 const base=pad(i)+' '+names[i-1];
 let input=path.join(work,pad(i)+'-'+fmt+'.png');
-const dest=path.join(root,'Wallpapers',fmt,base),limit=fmt==='macOS'?15000000:10000000;
+const dest=path.join(root,fmt,base),limit=fmt==='macOS'?15000000:10000000;
 const s=sharp(input,{limitInputPixels:false,failOn:'warning'}).removeAlpha().toColourspace('srgb').withIccProfile('srgb');
 const meta=await s.metadata();
 if(meta.width!==w||meta.height!==h)throw Error('Wrong dimensions '+input);

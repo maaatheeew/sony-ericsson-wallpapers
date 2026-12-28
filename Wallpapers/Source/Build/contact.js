@@ -6,7 +6,7 @@ fs.mkdirSync(out,{recursive:true})
 const id=k=>('0'+k).slice(-2)
 const centres=[[93,123],[31,92],[84,68],[81,79],[60,28],[46,43],[88,88],[23,55],[64,66],[49,91],[103,81],[47,62],[48,92],[68,70],[56.4,37.6]]
 const title=k=>id(k)+'   '+names[k-1]
-function get(k,dir=path.join(root,'Wallpapers'),fmt='3x4'){
+function get(k,dir=root,fmt='3x4'){
  const folder=path.join(dir,fmt)
  return path.join(folder,fs.readdirSync(folder).find(file=>file.startsWith(id(k)+' ')))
 }

@@ -10,7 +10,7 @@ async function check(fmt,w,h,cols,dw,dh){
  if(cb)labels+='<text x="26" y="39" font-size="22">Слева оригинал K320i, справа восстановленный кадр</text>'
  let imgs=[]
  for(let i=1;i<=15;i++){
-  const key=pad(i),title=names[i-1],dir=path.join(root,'Wallpapers',cb?'3x4':fmt)
+  const key=pad(i),title=names[i-1],dir=path.join(root,cb?'3x4':fmt)
   const files=fs.readdirSync(dir).filter(f=>f.startsWith(key+' '))
   if(files.length!==1)throw Error(key+' missing or duplicates '+dir)
   const file=path.join(dir,files[0]),size=fs.statSync(file).size,src=sharp(file,{failOn:'warning'}),info=await src.metadata()

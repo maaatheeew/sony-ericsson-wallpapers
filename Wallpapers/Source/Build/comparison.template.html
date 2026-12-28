@@ -184,7 +184,7 @@ function change(index){
 }
 function loadImage(keep=false){
  version()
- const f=current(),path=(before?(first?'Archive/Review-1/':second?'Archive/Review-2/':'Archive/Review-3/'):'')+'Wallpapers/'+fmt+'/'+encodeURIComponent(f.file)+'?rev='+f.bytes,id=++seq
+ const f=current(),path=(before?'Archive/Review-'+(first?1:second?2:3)+'/Wallpapers/':'')+fmt+'/'+encodeURIComponent(f.file)+'?rev='+f.bytes,id=++seq
  $('full').href=path
  $('loading').hidden=false;$('loading').textContent='Загрузка…'
  const im=$('result')
@@ -300,7 +300,8 @@ $('manual').onclick=()=>{$('summary').select();if(document.execCommand('copy')){
 $('close').onclick=()=>$('fallback').close()
 new ResizeObserver(measure).observe($('studio'))
 filterList(filtered)
-if(location.hash==='#mac15'){fmt='macOS';mode='whole';change(14)}else if(location.hash==='#09')change(8);else if(location.hash==='#04')change(3);else change(0)
+if(location.hash==='#mac15'){fmt='macOS';mode='whole';change(14)}
+else change(Math.max(0,items.findIndex(item=>'#'+item.id===location.hash)))
 $('changes').textContent='С правками '+changed.size
 if(first||second)$('prior').click()
 </script></body></html>
