@@ -1,0 +1,452 @@
+[
+  {
+    "id": "01",
+    "name": "Digital Life",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 3621262,
+    "file": "01 Digital Life.png",
+    "mae": 27.63
+  },
+  {
+    "id": "02",
+    "name": "Pink Plastic",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 4068950,
+    "file": "02 Pink Plastic.png",
+    "mae": 31.86
+  },
+  {
+    "id": "03",
+    "name": "Ribbon Threads",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 4981656,
+    "file": "03 Ribbon Threads.png",
+    "mae": 28.6
+  },
+  {
+    "id": "04",
+    "name": "Blue Pattern",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 7343034,
+    "file": "04 Blue Pattern.png",
+    "mae": 40.96
+  },
+  {
+    "id": "05",
+    "name": "Light Beam",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 7508159,
+    "file": "05 Light Beam.jpg",
+    "mae": 42.93
+  },
+  {
+    "id": "06",
+    "name": "Autumn",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 9074761,
+    "file": "06 Autumn.png",
+    "mae": 19.28
+  },
+  {
+    "id": "07",
+    "name": "Barcode Flowers",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 1104814,
+    "file": "07 Barcode Flowers.png",
+    "mae": 21.46
+  },
+  {
+    "id": "08",
+    "name": "Twister",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 2223728,
+    "file": "08 Twister.png",
+    "mae": 6.22
+  },
+  {
+    "id": "09",
+    "name": "Heart of Glass",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 894290,
+    "file": "09 Heart of Glass.png",
+    "mae": 8.88
+  },
+  {
+    "id": "10",
+    "name": "Sony Ericsson",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 990008,
+    "file": "10 Sony Ericsson.png",
+    "mae": 1.81
+  },
+  {
+    "id": "11",
+    "name": "Leaves",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 304607,
+    "file": "11 Leaves.png",
+    "mae": 4.12
+  },
+  {
+    "id": "12",
+    "name": "Medallion",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 864836,
+    "file": "12 Medallion.png",
+    "mae": 5.73
+  },
+  {
+    "id": "13",
+    "name": "Flower",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 374312,
+    "file": "13 Flower.png",
+    "mae": 7.22
+  },
+  {
+    "id": "14",
+    "name": "Spots",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 442320,
+    "file": "14 Spots.png",
+    "mae": 2.56
+  },
+  {
+    "id": "15",
+    "name": "Glass",
+    "format": "3x4",
+    "width": 3600,
+    "height": 4800,
+    "bytes": 5311190,
+    "file": "15 Glass.png",
+    "mae": 24.22
+  },
+  {
+    "id": "01",
+    "name": "Digital Life",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 2388496,
+    "file": "01 Digital Life.png",
+    "mae": 27.65
+  },
+  {
+    "id": "02",
+    "name": "Pink Plastic",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 2982435,
+    "file": "02 Pink Plastic.png",
+    "mae": 31.86
+  },
+  {
+    "id": "03",
+    "name": "Ribbon Threads",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 3558439,
+    "file": "03 Ribbon Threads.png",
+    "mae": 28.58
+  },
+  {
+    "id": "04",
+    "name": "Blue Pattern",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 7487216,
+    "file": "04 Blue Pattern.png",
+    "mae": 40.97
+  },
+  {
+    "id": "05",
+    "name": "Light Beam",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 9939067,
+    "file": "05 Light Beam.png",
+    "mae": 42.94
+  },
+  {
+    "id": "06",
+    "name": "Autumn",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 7143264,
+    "file": "06 Autumn.png",
+    "mae": 19.26
+  },
+  {
+    "id": "07",
+    "name": "Barcode Flowers",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 751869,
+    "file": "07 Barcode Flowers.png",
+    "mae": 21.48
+  },
+  {
+    "id": "08",
+    "name": "Twister",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 2207692,
+    "file": "08 Twister.png",
+    "mae": 6.24
+  },
+  {
+    "id": "09",
+    "name": "Heart of Glass",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 630934,
+    "file": "09 Heart of Glass.png",
+    "mae": 8.87
+  },
+  {
+    "id": "10",
+    "name": "Sony Ericsson",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 638076,
+    "file": "10 Sony Ericsson.png",
+    "mae": 1.81
+  },
+  {
+    "id": "11",
+    "name": "Leaves",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 263451,
+    "file": "11 Leaves.png",
+    "mae": 4.13
+  },
+  {
+    "id": "12",
+    "name": "Medallion",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 784314,
+    "file": "12 Medallion.png",
+    "mae": 5.73
+  },
+  {
+    "id": "13",
+    "name": "Flower",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 279784,
+    "file": "13 Flower.png",
+    "mae": 7.22
+  },
+  {
+    "id": "14",
+    "name": "Spots",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 478694,
+    "file": "14 Spots.png",
+    "mae": 2.58
+  },
+  {
+    "id": "15",
+    "name": "Glass",
+    "format": "iPhone",
+    "width": 2640,
+    "height": 5736,
+    "bytes": 3849449,
+    "file": "15 Glass.png",
+    "mae": 24.22
+  },
+  {
+    "id": "01",
+    "name": "Digital Life",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 2590432,
+    "file": "01 Digital Life.png",
+    "mae": 27.64
+  },
+  {
+    "id": "02",
+    "name": "Pink Plastic",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 2981980,
+    "file": "02 Pink Plastic.png",
+    "mae": 31.86
+  },
+  {
+    "id": "03",
+    "name": "Ribbon Threads",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 3562380,
+    "file": "03 Ribbon Threads.png",
+    "mae": 28.59
+  },
+  {
+    "id": "04",
+    "name": "Blue Pattern",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 7903388,
+    "file": "04 Blue Pattern.png",
+    "mae": 40.97
+  },
+  {
+    "id": "05",
+    "name": "Light Beam",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 10521789,
+    "file": "05 Light Beam.png",
+    "mae": 42.94
+  },
+  {
+    "id": "06",
+    "name": "Autumn",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 6800145,
+    "file": "06 Autumn.png",
+    "mae": 19.25
+  },
+  {
+    "id": "07",
+    "name": "Barcode Flowers",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 685801,
+    "file": "07 Barcode Flowers.png",
+    "mae": 21.47
+  },
+  {
+    "id": "08",
+    "name": "Twister",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 1970195,
+    "file": "08 Twister.png",
+    "mae": 6.24
+  },
+  {
+    "id": "09",
+    "name": "Heart of Glass",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 600168,
+    "file": "09 Heart of Glass.png",
+    "mae": 8.86
+  },
+  {
+    "id": "10",
+    "name": "Sony Ericsson",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 564759,
+    "file": "10 Sony Ericsson.png",
+    "mae": 1.81
+  },
+  {
+    "id": "11",
+    "name": "Leaves",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 349961,
+    "file": "11 Leaves.png",
+    "mae": 4.12
+  },
+  {
+    "id": "12",
+    "name": "Medallion",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 804999,
+    "file": "12 Medallion.png",
+    "mae": 5.71
+  },
+  {
+    "id": "13",
+    "name": "Flower",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 310529,
+    "file": "13 Flower.png",
+    "mae": 7.22
+  },
+  {
+    "id": "14",
+    "name": "Spots",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 542395,
+    "file": "14 Spots.png",
+    "mae": 2.54
+  },
+  {
+    "id": "15",
+    "name": "Glass",
+    "format": "macOS",
+    "width": 5120,
+    "height": 2880,
+    "bytes": 4511598,
+    "file": "15 Glass.png",
+    "mae": 25.1
+  }
+]
