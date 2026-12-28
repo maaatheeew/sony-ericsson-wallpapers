@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3600" height="4800" viewBox="0 -5.333333333333329 128 170.66666666666666">
+<title>Sony Ericsson / 3x4</title>
+<defs>
+<radialGradient id="Orb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffaae" stop-opacity="1"/><stop offset="0.26" stop-color="#e2b961" stop-opacity="1"/><stop offset="0.46" stop-color="#9c7809" stop-opacity="1"/><stop offset="0.65" stop-color="#6b3802" stop-opacity="0.9"/><stop offset="0.86" stop-color="#581400" stop-opacity="0.31"/><stop offset="1" stop-color="#300701" stop-opacity="0"/></radialGradient>
+<radialGradient id="Amber" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe940" stop-opacity="1"/><stop offset="0.15" stop-color="#fde30a" stop-opacity="1"/><stop offset="0.42" stop-color="#d87409" stop-opacity="0.64"/><stop offset="0.67" stop-color="#d24a00" stop-opacity="0.2"/><stop offset="1" stop-color="#5c2000" stop-opacity="0"/></radialGradient>
+<radialGradient id="Lens" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#b88e80" stop-opacity="1"/><stop offset="0.39" stop-color="#a08584" stop-opacity="1"/><stop offset="0.65" stop-color="#9c9b43" stop-opacity="0.53"/><stop offset="1" stop-color="#c2bf08" stop-opacity="0"/></radialGradient>
+<radialGradient id="Corona" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.26" stop-color="#fff791" stop-opacity="1"/><stop offset="0.52" stop-color="#feee55" stop-opacity="0.75"/><stop offset="0.79" stop-color="#ec9c38" stop-opacity="0.31"/><stop offset="1" stop-color="#ed6900" stop-opacity="0"/></radialGradient>
+<radialGradient id="Hotspot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.48" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.67" stop-color="#fffef2" stop-opacity="0.73"/><stop offset="0.89" stop-color="#fefd9e" stop-opacity="0.33"/><stop offset="1" stop-color="#efff9f" stop-opacity="0"/></radialGradient>
+<radialGradient id="TopGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe940" stop-opacity="1"/><stop offset="0.15" stop-color="#fde30a" stop-opacity="1"/><stop offset="0.42" stop-color="#d87409" stop-opacity="0.64"/><stop offset="0.67" stop-color="#d24a00" stop-opacity="0.2"/><stop offset="1" stop-color="#5c2000" stop-opacity="0"/></radialGradient>
+<radialGradient id="TopHalo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fbfdff" stop-opacity="1"/><stop offset="0.32" stop-color="#ccdfff" stop-opacity="1"/><stop offset="0.45" stop-color="#d5fab4" stop-opacity="1"/><stop offset="0.61" stop-color="#ccdd09" stop-opacity="0.68"/><stop offset="1" stop-color="#fc8100" stop-opacity="0"/></radialGradient>
+<radialGradient id="TopStar" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="0.37" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#ffffde" stop-opacity="0"/></radialGradient>
+<radialGradient id="Reflex" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7f814c" stop-opacity="1"/><stop offset="0.23" stop-color="#828055" stop-opacity="1"/><stop offset="0.37" stop-color="#656309" stop-opacity="1"/><stop offset="0.69" stop-color="#8a3a01" stop-opacity="0.39"/><stop offset="1" stop-color="#862504" stop-opacity="0"/></radialGradient>
+<radialGradient id="Gold" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe940" stop-opacity="1"/><stop offset="0.15" stop-color="#fde30a" stop-opacity="1"/><stop offset="0.42" stop-color="#d87409" stop-opacity="0.64"/><stop offset="0.67" stop-color="#d24a00" stop-opacity="0.2"/><stop offset="1" stop-color="#5c2000" stop-opacity="0"/></radialGradient>
+<radialGradient id="Spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffd89" stop-opacity="1"/><stop offset="0.32" stop-color="#fbf22b" stop-opacity="1"/><stop offset="0.55" stop-color="#e8cf11" stop-opacity="0.9"/><stop offset="1" stop-color="#db6303" stop-opacity="0"/></radialGradient>
+<radialGradient id="Lower" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8b6470" stop-opacity="1"/><stop offset="0.17" stop-color="#8c8841" stop-opacity="1"/><stop offset="0.32" stop-color="#6a5e00" stop-opacity="1"/><stop offset="0.6" stop-color="#6c3300" stop-opacity="0.48"/><stop offset="1" stop-color="#491800" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="-1" y="-6.333" width="130" height="172.667" fill="#040404" opacity="1"/>
+<g id="Flare" >
+<g transform="translate(45 89) rotate(-13) scale(1)" >
+<ellipse cx="0" cy="0" rx="22.4" ry="22.9" fill="url(#Orb)" opacity="1"/>
+</g>
+<g transform="translate(46.7 95) rotate(-42) scale(1)" >
+<ellipse cx="0" cy="0" rx="16" ry="15" fill="url(#Amber)" opacity="0.95"/>
+</g>
+<g transform="translate(43 85) rotate(-30) scale(1)" >
+<ellipse cx="0" cy="0" rx="16.2" ry="10.9" fill="url(#Lens)" opacity="1"/>
+</g>
+<g transform="translate(49.3 91.6) rotate(-40) scale(1)" >
+<ellipse cx="0" cy="0" rx="13.1" ry="14.7" fill="url(#Corona)" opacity="1"/>
+</g>
+<g transform="translate(49.4 92.7) rotate(-41) scale(1)" >
+<ellipse cx="0" cy="0" rx="8.9" ry="5.1" fill="url(#Hotspot)" opacity="1"/>
+</g>
+<g transform="translate(71.1 58.8) rotate(-23) scale(1)" >
+<ellipse cx="0" cy="0" rx="10.1" ry="11.66" fill="url(#TopGlow)" opacity="1"/>
+</g>
+<g transform="translate(70.6 58.7) rotate(-22) scale(1)" >
+<ellipse cx="0" cy="0" rx="6.5" ry="7.3" fill="url(#TopHalo)" opacity="1"/>
+</g>
+<g transform="translate(70.6 58.6) rotate(8) scale(1)" >
+<ellipse cx="0" cy="0" rx="3.14" ry="3.2" fill="url(#TopStar)" opacity="1"/>
+</g>
+<g transform="translate(91 69) rotate(-29) scale(1)" >
+<ellipse cx="0" cy="0" rx="11.4" ry="12.5" fill="url(#Reflex)" opacity="1"/>
+</g>
+<g transform="translate(83.2 77.5) rotate(-13) scale(1)" >
+<ellipse cx="0" cy="0" rx="9" ry="13" fill="url(#Gold)" opacity="0.77"/>
+</g>
+<g transform="translate(83.1 77.7) rotate(-18) scale(1)" >
+<ellipse cx="0" cy="0" rx="3.95" ry="6.5" fill="url(#Spot)" opacity="1"/>
+</g>
+<g transform="translate(79.8 102.2) rotate(11) scale(1)" >
+<ellipse cx="0" cy="0" rx="9" ry="9.9" fill="url(#Lower)" opacity="1"/>
+</g>
+</g>
+</svg>
