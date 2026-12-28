@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="48" viewBox="0 0 178 48" role="img" aria-labelledby="title">
+  <title id="title">Download all</title>
+  <rect width="178" height="48" rx="24" fill="#0066cc"/>
+  <path d="M34 14.5V27m-5-5 5 5 5-5m-13 5v3.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V27" stroke="white" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="99" y="30" fill="white" font-family="-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" text-anchor="middle" font-size="17" font-weight="500" letter-spacing="-.35">Download all</text>
+</svg>

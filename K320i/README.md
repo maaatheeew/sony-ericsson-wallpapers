@@ -1,5 +1,11 @@
 # Sony Ericsson K320i
 
+[![Blue Pattern на K320i, iPhone 18 Pro и iMac](Previews/Devices/04.jpg)](Previews/Devices/README.md)
+
+[Галерея на трёх экранах](Previews/Devices/README.md) · [Скачать 15 иллюстраций](https://github.com/maaatheeew/sony-ericsson-wallpapers/releases/download/k320i/k320i-devices.zip)
+
+После распаковки откройте `Устройства.html` в браузере. Листайте сюжеты стрелками или выбирайте миниатюру. Слева показан исходный кадр с телефона, в центре и справа — обои для iPhone и Mac. Масштаб устройств подобран для сравнения рисунка.
+
 [Открыть сравнение в браузере](Сравнение.html) · [PDF](K320i.pdf) · [Все пары](Previews/Comparison.png) · [Галерея оригиналов](Previews/K320i.png) · [Редактируемые сцены Blender](Source/Blender) · [Векторные исходники](Source/SVG)
 
 В коллекции 15 сюжетов. Для каждого есть три статичных версии в sRGB. В папках имена файлов начинаются с одинакового номера.

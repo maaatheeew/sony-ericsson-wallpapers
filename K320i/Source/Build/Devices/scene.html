@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{background:#f5f5f7;overflow:hidden}
+#studio{width:2520px;height:1392px;position:relative;overflow:hidden;isolation:isolate;background:#f5f5f7;transform-origin:0 0}
+#studio div,#studio img{position:absolute;display:block;transform-origin:0 0}
+.cover{object-fit:cover;}
+#computer{width:2520px;height:1360px;clip-path:polygon(542px 0,1975px 0,1975px 1184px,1510px 1184px,1510px 1212px,542px 1212px)}
+#apple{width:1264px;height:711px;left:626.5px;top:117.5px}
+#mobile{width:1800px;height:1800px}
+#pro{left:501px;top:33px;width:798px;height:1734px;clip-path:path('M172 0 H626 C670 0 700 2 721 11 C756 24 779 47 791 83 C797 103 798 130 798 172 V1562 C798 1604 797 1631 791 1651 C779 1687 756 1710 721 1723 C700 1732 670 1734 626 1734 H172 C128 1734 98 1732 77 1723 C42 1710 19 1687 7 1651 C1 1631 0 1604 0 1562 V172 C0 130 1 103 7 83 C19 47 42 24 77 11 C98 2 128 0 172 0 Z')}
+#island{top:62px;left:806px;width:188px;height:73px;overflow:hidden;border-radius:44px;background:#030303}
+#island img{left:-806px;top:-62px}
+#feature{width:500px;height:650px}
+#feature .case{clip-path:path('M250 15 C208 15 171 18 147 23 C124 28 115 43 114 74 L115 575 C115 601 118 618 131 624 C148 635 176 635 250 636 C322 635 352 635 370 624 C382 618 386 601 386 575 L387 74 C386 43 377 28 353 23 C329 18 292 15 250 15 Z')}
+#mobile .case{clip-path:inset(2px 458px 4px 458px round 156px)}
+#mobile{filter:drop-shadow(1px 8px 10px #1a1c2d0c)}
+#feature{filter:drop-shadow(2px 5px 5px #1a1c2d10)}
+#phone{left:160px;top:114px;width:179px;height:223px;border-radius:3px;box-shadow:0 0 0 1px #181716}
+#glass{left:159px;top:114px;width:181px;height:224px;box-shadow:inset 0 0 5px 2px #0008;border-radius:3px;background:linear-gradient(119deg,#ffffff0c,transparent 48%)}
+.floor{background:radial-gradient(ellipse closest-side,rgba(16,19,26,.24),rgba(29,24,16,.10) 56%,transparent);border-radius:100%;transform:translate(-50%,-50%);filter:blur(5px)}
+</style>
+<div id="studio">
+<div id="computer"><img class="case" data-body="macfront"><img class="cover" id="apple"></div>
+<div id="mobile"><img class="case" data-body="argent"><img class="cover" id="pro"><div id="island"><img data-body="argent"></div></div>
+<div id="feature"><img class="case" data-body="arena"><img class="cover" id="phone"><div id="glass"></div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id)
+function layout(a,b,c){
+ document.querySelectorAll('.floor').forEach(el=>el.remove())
+ function ground(x,y,w,h,alpha){
+ const el=document.createElement('div');el.className='floor'
+ Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px',opacity:alpha})
+ $('studio').insertBefore(el,$('mobile'))
+ }
+ for(const [id,[x,y,k],xc,yc] of [['computer',c,1258.5,1278],['mobile',b,900,1795],['feature',a,250,636]]){
+   $(id).style.transform='translate('+(x-k*xc)+'px,'+(y-k*yc)+'px) scale('+k+')'
+ }
+ for(const [item,size] of [[a,274],[b,875]]){
+  let [x,y,k]=item
+  ground(x,y+3,k*size*1.64,44,.63);ground(x,y,k*size*1.08,17,.98)
+ }
+}
+async function populate(paths,devices){
+ for(const item of document.querySelectorAll('[data-body]')){
+   if(!item.hasAttribute('src'))item.src=devices[item.dataset.body]
+ }
+ for(const [key,src] of Object.entries(paths))$(key).src=src
+ await Promise.all([...document.images].map(i=>i.decode()))
+}
+</script>

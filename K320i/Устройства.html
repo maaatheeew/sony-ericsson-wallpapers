@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sony Ericsson K320i</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#1d1d1f;background:#fff;-webkit-font-smoothing:antialiased;--blue:#06c}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #0071e3;outline-offset:4px}
+header,.title,footer,nav{display:flex;align-items:center}
+header{width:min(1180px,92%);height:60px;justify-content:space-between;margin:auto}
+header strong{font-size:21px;letter-spacing:-.045em;font-weight:600}
+header a{font-size:14px}
+main{display:flex;flex-direction:column;align-items:center}
+section{background:#f5f5f7;width:100%;display:flex;justify-content:center;position:relative}
+#full{display:block;width:min(100%,1350px,calc((100svh - 286px)*1.810345));min-width:min(550px,100%);cursor:zoom-in}
+#photo{display:block;width:100%;height:auto;aspect-ratio:2520/1392}
+button{font:inherit;border:none;cursor:pointer;background:transparent;padding:0;color:inherit;-webkit-tap-highlight-color:transparent}
+.title{justify-content:space-between;gap:20px;width:min(500px,91%);margin:clamp(16px,2.5vh,30px) auto 12px;text-align:center}
+.title button{border-radius:100%;background:#f1f1f3;width:40px;height:40px;display:grid;place-items:center;flex-shrink:0}
+.title button:hover{background:#e6e6ea}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#count{display:block;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:.055em;color:#66666b}
+h1{margin:4px 0 0;font-size:clamp(26px,3.5vw,36px);font-weight:600;letter-spacing:-.045em;line-height:1.12}
+nav{width:max-content;max-width:100%;gap:12px;overflow:auto;scrollbar-width:none;padding:10px 12px}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;position:relative}
+nav button:after{content:"";position:absolute;inset:0;border:1px solid #00000012;border-radius:9px}
+nav img{display:block;height:47px;width:38px;border-radius:9px;object-fit:cover}
+nav button[aria-current=true]:before{content:"";position:absolute;inset:-5px;border:2px solid #0071e3;border-radius:14px}
+footer{justify-content:center;gap:24px;padding:12px 12px 24px;font-size:15px}
+@media(max-width:760px){
+ header{height:56px}header strong{font-size:17px}header a{font-size:13px}
+ footer{font-size:14px;gap:20px}
+ .title{margin:24px auto 16px;gap:7px}
+ nav{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 15px;padding:12px 10px}
+ nav img{width:clamp(37px,min(14vw,6.7svh),62px);height:auto;aspect-ratio:4/5}
+ nav button[aria-current=true]:before{inset:-4px}
+ section{padding:10px 0}
+}
+@media(max-width:350px){header strong{font-size:15px}nav{gap:12px 7px}footer{gap:13px}}
+</style>
+</head>
+<body>
+<header><strong>Sony Ericsson K320i</strong><a id="compare" href="Сравнение.html">Сравнить с оригиналом</a></header>
+<main>
+<section aria-label="На экранах K320i, iPhone 18 Pro и iMac">
+<a id="full" target="_blank" rel="noopener" title="Открыть в полном размере"><img id="photo" width="2520" height="1392" alt=""></a>
+</section>
+<div class="title">
+<button id="previous" aria-label="Предыдущие обои" title="Назад (←)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div aria-live="polite" aria-atomic="true"><span id="count"></span><h1></h1></div>
+<button id="next" aria-label="Следующие обои" title="Вперёд (→)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<nav aria-label="Выбрать обои"></nav>
+<footer aria-label="Скачать"><a download>Оригинал</a><a download>3∶4</a><a download>iPhone</a><a download>Mac 5K</a></footer>
+</main>
+<script>
+const designs=[
+ {
+  "num": "01",
+  "name": "Digital Life",
+  "files": [
+   "Reference/Digital%20Life.jpg",
+   "Wallpapers/3x4/01%20Digital%20Life.png",
+   "Wallpapers/iPhone/01%20Digital%20Life.png",
+   "Wallpapers/macOS/01%20Digital%20Life.png"
+  ]
+ },
+ {
+  "num": "02",
+  "name": "Pink Plastic",
+  "files": [
+   "Reference/Pink%20Plastic.jpg",
+   "Wallpapers/3x4/02%20Pink%20Plastic.png",
+   "Wallpapers/iPhone/02%20Pink%20Plastic.png",
+   "Wallpapers/macOS/02%20Pink%20Plastic.png"
+  ]
+ },
+ {
+  "num": "03",
+  "name": "Ribbon Threads",
+  "files": [
+   "Reference/Ribbon%20Threads.jpg",
+   "Wallpapers/3x4/03%20Ribbon%20Threads.png",
+   "Wallpapers/iPhone/03%20Ribbon%20Threads.png",
+   "Wallpapers/macOS/03%20Ribbon%20Threads.png"
+  ]
+ },
+ {
+  "num": "04",
+  "name": "Blue Pattern",
+  "files": [
+   "Reference/Blue%20Pattern.jpg",
+   "Wallpapers/3x4/04%20Blue%20Pattern.png",
+   "Wallpapers/iPhone/04%20Blue%20Pattern.png",
+   "Wallpapers/macOS/04%20Blue%20Pattern.png"
+  ]
+ },
+ {
+  "num": "05",
+  "name": "Light Beam",
+  "files": [
+   "Reference/Light%20Beam.jpg",
+   "Wallpapers/3x4/05%20Light%20Beam.jpg",
+   "Wallpapers/iPhone/05%20Light%20Beam.png",
+   "Wallpapers/macOS/05%20Light%20Beam.png"
+  ]
+ },
+ {
+  "num": "06",
+  "name": "Autumn",
+  "files": [
+   "Reference/Autumn.png",
+   "Wallpapers/3x4/06%20Autumn.png",
+   "Wallpapers/iPhone/06%20Autumn.png",
+   "Wallpapers/macOS/06%20Autumn.png"
+  ]
+ },
+ {
+  "num": "07",
+  "name": "Barcode Flowers",
+  "files": [
+   "Reference/Barcode%20Flowers.jpg",
+   "Wallpapers/3x4/07%20Barcode%20Flowers.png",
+   "Wallpapers/iPhone/07%20Barcode%20Flowers.png",
+   "Wallpapers/macOS/07%20Barcode%20Flowers.png"
+  ]
+ },
+ {
+  "num": "08",
+  "name": "Twister",
+  "files": [
+   "Reference/Twister.gif",
+   "Wallpapers/3x4/08%20Twister.png",
+   "Wallpapers/iPhone/08%20Twister.png",
+   "Wallpapers/macOS/08%20Twister.png"
+  ]
+ },
+ {
+  "num": "09",
+  "name": "Heart of Glass",
+  "files": [
+   "Reference/Heart%20of%20Glass.gif",
+   "Wallpapers/3x4/09%20Heart%20of%20Glass.png",
+   "Wallpapers/iPhone/09%20Heart%20of%20Glass.png",
+   "Wallpapers/macOS/09%20Heart%20of%20Glass.png"
+  ]
+ },
+ {
+  "num": "10",
+  "name": "Sony Ericsson",
+  "files": [
+   "Reference/Sony%20Ericsson.gif",
+   "Wallpapers/3x4/10%20Sony%20Ericsson.png",
+   "Wallpapers/iPhone/10%20Sony%20Ericsson.png",
+   "Wallpapers/macOS/10%20Sony%20Ericsson.png"
+  ]
+ },
+ {
+  "num": "11",
+  "name": "Leaves",
+  "files": [
+   "Reference/Leaves.png",
+   "Wallpapers/3x4/11%20Leaves.png",
+   "Wallpapers/iPhone/11%20Leaves.png",
+   "Wallpapers/macOS/11%20Leaves.png"
+  ]
+ },
+ {
+  "num": "12",
+  "name": "Medallion",
+  "files": [
+   "Reference/Medallion.gif",
+   "Wallpapers/3x4/12%20Medallion.png",
+   "Wallpapers/iPhone/12%20Medallion.png",
+   "Wallpapers/macOS/12%20Medallion.png"
+  ]
+ },
+ {
+  "num": "13",
+  "name": "Flower",
+  "files": [
+   "Reference/Flower.gif",
+   "Wallpapers/3x4/13%20Flower.png",
+   "Wallpapers/iPhone/13%20Flower.png",
+   "Wallpapers/macOS/13%20Flower.png"
+  ]
+ },
+ {
+  "num": "14",
+  "name": "Spots",
+  "files": [
+   "Reference/Spots.gif",
+   "Wallpapers/3x4/14%20Spots.png",
+   "Wallpapers/iPhone/14%20Spots.png",
+   "Wallpapers/macOS/14%20Spots.png"
+  ]
+ },
+ {
+  "num": "15",
+  "name": "Glass",
+  "files": [
+   "Reference/Glass.jpg",
+   "Wallpapers/3x4/15%20Glass.png",
+   "Wallpapers/iPhone/15%20Glass.png",
+   "Wallpapers/macOS/15%20Glass.png"
+  ]
+ }
+];
+const $=selector=>document.querySelector(selector);
+let index;
+const buttons=designs.map(({num,name},i)=>{
+ const b=document.createElement("button"),img=new Image();
+ b.title=num+" "+name;
+ b.setAttribute("aria-label",b.title);
+ img.alt="";
+ img.src="Reference/Frames/"+num+".png";
+ b.append(img);
+ b.onclick=()=>select(i);
+ $("nav").append(b);
+ return b;
+});
+function select(i,update=true){
+ index=(i+designs.length)%designs.length;
+ const {num,name,files}=designs[index];
+ if(update){
+  try{history.replaceState(null,"","#"+num)}catch{location.hash=num}
+ }
+ document.title=name+" — Sony Ericsson K320i";
+ $("#photo").src=$("#full").href="Previews/Devices/"+num+".jpg";
+ $("#photo").alt=name+" на Sony Ericsson K320i, iPhone 18 Pro и iMac";
+ $("#compare").href="Сравнение.html#"+num;
+ $("h1").textContent=name;
+ $("#count").textContent=num+" / "+designs.length;
+ document.querySelectorAll("footer a").forEach((a,j)=>a.href=files[j]);
+ buttons.forEach((b,j)=>b.setAttribute("aria-current",String(j===index)));
+ if(document.activeElement?.closest("nav"))buttons[index].focus({preventScroll:true});
+ const rail=$("nav");
+ rail.scrollLeft=buttons[index].offsetLeft-rail.offsetLeft-(rail.clientWidth-buttons[index].clientWidth)/2;
+}
+function fromHash(){
+ const match=designs.findIndex(d=>d.num===location.hash.slice(1));
+ select(match<0?3:match,false);
+}
+$("#previous").onclick=()=>select(index-1);
+$("#next").onclick=()=>select(index+1);
+addEventListener("keydown",e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+  e.preventDefault();
+  select(index+(e.key==="ArrowLeft"?-1:1));
+ }
+});
+let touch;
+$("section").addEventListener("touchstart",e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+$("section").addEventListener("touchend",e=>{
+ if(!touch)return;
+ const t=e.changedTouches[0],dx=t.clientX-touch.clientX,dy=t.clientY-touch.clientY;
+ if(Math.abs(dx)>Math.max(44,Math.abs(dy)*1.4))select(index+(dx<0?1:-1));
+ touch=null;
+},{passive:true});
+addEventListener("hashchange",fromHash);
+fromHash();
+</script>
+</body>
+</html>
